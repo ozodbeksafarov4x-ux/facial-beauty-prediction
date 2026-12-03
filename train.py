@@ -3,9 +3,9 @@ train.py — trains the attractiveness model and saves the best checkpoint.
 
 Usage:
     python train.py \
-        --image_dir D:\warrior\Desktop\files\datasetv2\SCUT-FBP5500_v2\Images \
-        --train_txt "D:\warrior\Desktop\files\datasetv2\SCUT-FBP5500_v2\train_test_files\split_of_60%training and 40%testing\train.txt" \
-        --test_txt  "D:\warrior\Desktop\files\datasetv2\SCUT-FBP5500_v2\train_test_files\split_of_60%training and 40%testing\test.txt"
+        --image_dir path/to/SCUT-FBP5500_v2/Images \
+        --train_txt "path/to/SCUT-FBP5500_v2/train_test_files/split_of_60%training and 40%testing/train.txt" \
+        --test_txt  "path/to/SCUT-FBP5500_v2/train_test_files/split_of_60%training and 40%testing/test.txt"
 """
 
 import argparse

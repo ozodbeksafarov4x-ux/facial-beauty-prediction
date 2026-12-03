@@ -1,0 +1,4 @@
+*.pth
+*.zip
+datasetv2/
+__pycache__/
